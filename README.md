@@ -1,1 +1,1 @@
-# Cat-VS-Dog-Image-Classifier
+# Cat-vs-Dog-image-Classifier
